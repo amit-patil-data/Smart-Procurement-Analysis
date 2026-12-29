@@ -26,7 +26,7 @@ The objective is to analyze procurement operations, monitor vendor performance, 
 - Present procurement insights through an interactive dashboard.
 
 ## 📈 Dashboard
-
+![Smart Procurement Dashboard](./Smart-Procurement-Dashboard.png)
 The Excel workbook contains an interactive Smart Procurement / Vendor Invoice Dashboard with:
 
 - Monthly Spend

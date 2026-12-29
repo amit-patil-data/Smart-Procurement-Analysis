@@ -36,7 +36,7 @@ The Excel workbook contains an interactive Smart Procurement / Vendor Invoice Da
 - Interactive Filters
 
 ## 📂 Project File
-
+[Download Excel Dashboard](./Smart_Procurement_10K_Dashboard_Updated-v2.xlsx)
 `Smart_Procurement_10K_Dashboard_Updated-v2.xlsx`
 
 ## 👨‍💻 Created By

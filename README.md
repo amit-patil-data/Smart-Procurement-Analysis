@@ -34,8 +34,13 @@ The Excel workbook contains an interactive Smart Procurement / Vendor Invoice Da
 - Purchase Value by Category
 - Delivery Status Breakdown
 - Interactive Filters
+  
+## 📸 Dashboard Preview
+
+![Smart Procurement Dashboard](Smart-Procurement-Dashboard.png.png)
 
 ## 📂 Project File
+
 [Download Excel Dashboard](./Smart_Procurement_10K_Dashboard_Updated-v2.xlsx)
 
 
